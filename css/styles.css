@@ -70,7 +70,7 @@ h1 {
   transform: translate(-50%, -50%);
 }
 .panel.gradevine { flex: 1.25 1 230px; }
-.panel.gradevine img { top: -4%; left: 64%; width: auto; height: 108%; transform: translateX(-49%); }
+.panel.gradevine img { top: 7%; left: 60%; width: auto; height: 86%; transform: translateX(-50%); }
 .gradevine { background: var(--mint); }
 .marinate { background: var(--tomato); }
 .neonfury { background: var(--night); color: #fff; }
@@ -112,10 +112,12 @@ h1 {
 .neonfury .button:focus-visible { outline-color: var(--teal); }
 
 .shots { flex: 1.25 1 330px; min-width: 0; }
-.grading { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.grading { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); }
 .grading img { grid-row: 1; width: 100%; }
 .answer { grid-column: 1 / 10; align-self: start; transform: rotate(-3deg); box-shadow: 0 14px 30px rgb(10 60 10 / 0.22); }
 .card { grid-column: 6 / 13; margin-top: 34%; z-index: 1; border-radius: 22px; box-shadow: 0 22px 50px rgb(10 60 10 / 0.32); }
+
+.arrow { position: absolute; left: 8%; top: 47%; width: 31.5%; fill: none; stroke: var(--ink); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
 
 .band.marinate { padding-bottom: 0; }
 .band.marinate .band-inner { align-items: flex-end; }

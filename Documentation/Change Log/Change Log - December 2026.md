@@ -6,4 +6,5 @@
 - Added: `img/` with app artwork, a share image and a favicon
 - Updated: GradeVine now links to the App Store instead of "Coming Soon"
 - Removed: All JavaScript (`js/`), GSAP, Lenis, the preloader and the theme toggle. Text now lives directly in `index.html`
+- Updated: GradeVine and Neon Fury text, an arrow from the handwriting to the app screenshot, and the whole GradeVine icon
 - Note: The Architecture, System Guide and User Guide docs still describe the December 2025 site
