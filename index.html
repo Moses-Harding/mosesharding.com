@@ -1,198 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moses Harding — iOS Developer & Product Manager</title>
-    <meta name="description" content="iOS developer and product manager in NYC building apps that solve real problems. Creator of GradeVine.">
-    <meta name="theme-color" content="#0055ff">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Moses Harding — iOS Developer">
-    <meta property="og:description" content="iOS developer and product manager building apps that solve real problems.">
-    <meta property="og:type" content="website">
-
-    <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>M</text></svg>">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css">
-
-    <!-- Config (load before body for immediate access) -->
-    <script src="js/config.js"></script>
-
-    <!-- GSAP + ScrollTrigger -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-
-    <!-- Lenis Smooth Scroll -->
-    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moses Harding: apps for teachers, cooks and rivals</title>
+<meta name="description" content="Moses Harding is an iOS developer and product manager in New York, and the maker of GradeVine, Marinate and Neon Fury.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://www.mosesharding.com/">
+<meta property="og:title" content="Moses Harding">
+<meta property="og:description" content="I make apps for teachers, cooks and rivals.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.mosesharding.com/">
+<meta property="og:image" content="https://www.mosesharding.com/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="loading">
-    <!-- Preloader -->
-    <div class="preloader" id="preloader">
-        <div class="preloader-content">
-            <svg class="preloader-logo" viewBox="0 0 100 100" width="80" height="80">
-                <path class="preloader-logo-path" d="M15 85 L15 15 L35 15 L50 55 L65 15 L85 15 L85 85 L70 85 L70 40 L55 80 L45 80 L30 40 L30 85 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <div class="preloader-text">Loading</div>
-        </div>
+<body>
+
+<header class="site-header">
+  <a class="site-name" href="#top">Moses Harding</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="mailto:moses.harding.dev@gmail.com">Email me</a>
+  </nav>
+</header>
+
+<main id="top">
+  <h1>I make apps for teachers, cooks and rivals.</h1>
+
+  <nav id="apps" class="lineup" aria-label="Apps">
+    <a class="panel gradevine" href="#gradevine"><img src="img/gradevine-glyph.webp" alt="" width="800" height="800"><span>GradeVine</span></a>
+    <a class="panel marinate" href="#marinate"><img src="img/marinate-glyph.webp" alt="" width="800" height="800"><span>Marinate</span></a>
+    <a class="panel neonfury" href="#neonfury"><img src="img/neon-fury-glyph.webp" alt="" width="800" height="800"><span>Neon Fury</span></a>
+  </nav>
+
+  <section id="gradevine" class="band gradevine">
+    <div class="band-inner">
+      <div class="copy">
+        <h2>GradeVine</h2>
+        <p class="lead">Grade a stack of handwritten work in about half the time.</p>
+        <p>I built it for my wife, who teaches, so I could spend a little more time with her. She has given feedback at every step. It reads the handwriting, sorts pages by student and lets you score with a tap. You make the final call on every grade.</p>
+        <a class="button" href="https://apps.apple.com/app/id6755069483">Get GradeVine on the App Store</a>
+        <p class="note">Free to start, for iPhone and iPad.</p>
+      </div>
+      <div class="shots grading">
+        <img class="answer" src="img/gradevine-answer.webp" alt="A student's handwritten quiz answer about the Apollo 11 mission" width="1000" height="611" loading="lazy">
+        <img class="card" src="img/gradevine-grading.webp" alt="The same answer in GradeVine, scored 1 out of 1 with a teacher comment" width="399" height="631" loading="lazy">
+      </div>
     </div>
+  </section>
 
-    <!-- Scroll Progress -->
-    <div class="scroll-progress">
-        <div class="scroll-progress-bar"></div>
+  <section id="marinate" class="band marinate">
+    <div class="band-inner">
+      <div class="copy">
+        <h2>Marinate</h2>
+        <p class="lead">The recipe card in the drawer, on everyone's phone.</p>
+        <p>Photograph a handwritten card, paste a link, or just say the recipe out loud. Marinate turns it into a clean recipe you can cook from, translate, and keep in a cookbook the whole family adds to.</p>
+        <a class="button" href="https://apps.apple.com/us/app/marinate-social-cookbooks/id6468971786">Get Marinate on the App Store</a>
+        <p class="note">Free, for iPhone and iPad.</p>
+      </div>
+      <div class="shots recipe">
+        <img class="paper" src="img/marinate-card.webp" alt="A handwritten recipe for tallarin saltado being scanned" width="527" height="732" loading="lazy">
+        <div class="phone"><img src="img/marinate-dictate.webp" alt="Marinate turning a recipe spoken in Italian into Bengali" width="527" height="1140" loading="lazy"></div>
+      </div>
     </div>
+  </section>
 
-    <!-- Header -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#" class="nav-logo">Moses Harding</a>
-            <ul class="nav-links">
-                <li><a href="#apps">Apps</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="nav-right">
-                <button class="theme-toggle" aria-label="Toggle dark mode" id="theme-toggle">
-                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                </button>
-            </div>
-        </nav>
-    </header>
+  <section id="neonfury" class="band neonfury">
+    <div class="band-inner">
+      <div class="copy">
+        <h2>Neon Fury</h2>
+        <p class="lead">A board game for two, until someone sets off a Nuclear Strike.</p>
+        <p>You each get 24 pieces on a 10 by 8 board. Then the power-ups start: artillery, landmines, magnets, and one that turns your opponent's pieces against them. Play friends or strangers, up to 30 games at a time.</p>
+        <a class="button" href="https://apps.apple.com/us/app/neon-fury/id1606637568">Get Neon Fury on the App Store</a>
+        <p class="note">Free, for iPhone.</p>
+      </div>
+      <div class="board"><img src="img/neon-fury-board.webp" alt="The Neon Fury board partway through a game" width="723" height="1238" loading="lazy"></div>
+    </div>
+  </section>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero">
-            <!-- Floating geometric shapes -->
-            <div class="hero-shapes">
-                <div class="hero-shape hero-shape-1"></div>
-                <div class="hero-shape hero-shape-2"></div>
-                <div class="hero-shape hero-shape-3"></div>
-                <div class="hero-shape hero-shape-4"></div>
-                <div class="hero-shape hero-shape-5"></div>
-            </div>
-
-            <!-- Grid lines background -->
-            <div class="hero-grid"></div>
-
-            <div class="container">
-                <h1 class="hero-title">
-                    Hi, I'm <span class="highlight">Moses</span>
-                </h1>
-                <p class="hero-tagline"><span class="gradient-text">iOS Developer & Product Manager</span></p>
-                <p class="hero-intro">
-                    I build apps focused on solving real problems. Based in NYC, crafting thoughtful software experiences.
-                </p>
-                <div class="hero-cta">
-                    <a href="#apps" class="btn btn-primary magnetic">
-                        View My Apps
-                        <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </a>
-                    <a href="#contact" class="btn btn-secondary magnetic">Get in Touch</a>
-                </div>
-            </div>
-            <div class="hero-scroll">
-                <div class="hero-scroll-indicator"></div>
-                <span>Scroll to explore</span>
-            </div>
-        </section>
-
-        <!-- Apps Section -->
-        <section id="apps" class="apps">
-            <div class="container">
-                <div class="apps-header">
-                    <span class="section-label">Portfolio</span>
-                    <h2 class="section-title">Apps I've Built</h2>
-                </div>
-
-                <div class="apps-grid" id="apps-grid">
-                    <!-- Apps are dynamically populated from config.js -->
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="about">
-            <div class="container">
-                <div class="about-header reveal">
-                    <span class="section-label">About</span>
-                    <h2 class="section-title">A bit about me</h2>
-                </div>
-                <div class="about-content reveal reveal-delay-1">
-                    <div class="about-text">
-                        <p>
-                            I'm Moses, an iOS developer and product manager based in NYC. I'm passionate about building apps that solve real problems and deliver meaningful value to users.
-                        </p>
-                        <p>
-                            <!-- [PLACEHOLDER: Add more about your background, interests, what you're working on] -->
-                            With a focus on clean design and intuitive user experiences, I build tools that help people work smarter and more efficiently. Currently interested in exploring how AI can enhance everyday workflows without losing the human element.
-                        </p>
-                    </div>
-                    <!-- [PLACEHOLDER: Optional - add stats or photo] -->
-                    <!--
-                    <div class="about-stats">
-                        <div class="stat-card">
-                            <div class="stat-number">5+</div>
-                            <div class="stat-label">Years Experience</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">3</div>
-                            <div class="stat-label">Apps Launched</div>
-                        </div>
-                    </div>
-                    -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <div class="contact-header reveal">
-                    <span class="section-label">Contact</span>
-                    <h2 class="section-title">Let's connect</h2>
-                    <p class="contact-intro">Interested in working together or just want to say hello? I'd love to hear from you.</p>
-                </div>
-                <div class="contact-links reveal reveal-stagger" id="contact-links">
-                    <!-- Contact links populated by JavaScript from config.js -->
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p class="footer-text">&copy; 2025 Moses Harding. Built with care in NYC.</p>
-            </div>
+  <section class="small-apps" aria-label="Smaller apps">
+    <div class="small-inner">
+      <div class="small-app">
+        <img src="img/weekly-mile-tracker.webp" alt="" width="216" height="216" loading="lazy">
+        <div>
+          <h3>Weekly Mile Tracker</h3>
+          <p>How far you ran this week, against your goal. <a href="https://apps.apple.com/us/app/weekly-mile-tracker/id6480136962" aria-label="Get Weekly Mile Tracker free">Get it free</a></p>
         </div>
-    </footer>
+      </div>
+      <div class="small-app">
+        <img src="img/alphagreek.webp" alt="" width="216" height="216" loading="lazy">
+        <div>
+          <h3>AlphaGreek</h3>
+          <p>Quizzes for reading the modern Greek alphabet. <a href="https://apps.apple.com/us/app/alphagreek/id1621863767" aria-label="Get AlphaGreek free">Get it free</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Scripts -->
-    <script src="js/animations.js"></script>
-    <script src="js/main.js"></script>
+  <section id="about" class="about">
+    <!-- To add a photo, put this line here:
+    <img class="portrait" src="img/moses.webp" alt="Moses Harding" width="680" height="850"> -->
+    <h2>I'm Moses, an iOS developer and product manager in New York.</h2>
+    <div class="contact" id="contact">
+      <!-- Moses's own two sentences go here, in a <p>. -->
+      <p>Found a bug, or want one of these to do something it doesn't? Write to me.</p>
+      <a class="email" href="mailto:moses.harding.dev@gmail.com">moses.harding.dev@gmail.com</a>
+      <div class="links">
+        <a href="https://github.com/Moses-Harding">GitHub</a>
+        <a href="https://www.linkedin.com/in/moses-harding/">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
 </body>
 </html>
